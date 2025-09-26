@@ -1,0 +1,39 @@
+* {
+  background: rgb(255, 208, 216);
+  border: none;
+  color: rgb(209, 41, 41);
+}
+
+.flex-colomn {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.js-num-a {
+  width: 250px;
+  background: rgb(253, 230, 234);
+  border-radius: 5px;
+}
+
+.js-num-b {
+  width: 250px;
+  background: rgb(253, 230, 234);
+  border-radius: 5px;
+}
+
+.js-select-operation {
+  border-radius: 20px;
+  border: none;
+  background: rgb(255, 237, 237);
+  color: rgb(209, 93, 93);
+}
+
+.js-btn-result {
+  border: none;
+  border-radius: 10px;
+  background: rgb(255, 237, 237);
+  color:  rgb(209, 93, 93);
+  padding: 5px 10px;
+}
+
